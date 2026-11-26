@@ -1,14 +1,14 @@
 # Network basics notes
 
-My notes while learning networking, written so I can explain each idea in an interview.
+Notes from learning networking. I write each one the way I'd say it out loud, so I remember it.
 
-- **IP address:** the address of a device on a network. IPv4 looks like 192.168.1.20.
-- **Subnet mask / gateway:** the mask says which addresses are local. The gateway (usually the router) is the way out to other networks.
-- **DHCP:** gives devices an IP address automatically. If it fails, Windows may self-assign 169.254.x.x.
-- **DNS:** turns names (example.com) into IP addresses. "Internet works by IP but not by name" points to DNS.
-- **Ports:** 22 SSH, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP.
-- **Useful commands:** `ping`, `tracert` / `traceroute`, `nslookup`, `ipconfig` / `ip a`.
+- IP address: where a device sits on the network. IPv4 looks like 192.168.1.20
+- subnet mask + gateway: the mask says what's local, the gateway (the router, usually) is the way out
+- DHCP: hands out IP addresses automatically. when it breaks, Windows gives itself 169.254.x.x
+- DNS: turns names into IPs. "ping 8.8.8.8 works but google.com doesn't" = DNS problem
+- ports worth knowing: 22 ssh, 53 dns, 80 http, 443 https, 3389 rdp
+- commands I keep using: `ping`, `tracert`, `nslookup`, `ipconfig`, `ip a`
 
-## Practice ideas I plan to do
-- Build a small virtual network in VirtualBox with two VMs and ping between them
-- Capture traffic with Wireshark and find a DNS request and a TCP handshake
+Want to try next:
+- two VMs in VirtualBox pinging each other
+- capture traffic in Wireshark and actually find a DNS request and a TCP handshake in it
